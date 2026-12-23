@@ -1014,7 +1014,7 @@ function App() {
           <span className="sidebar__label sidebar__label--bottom">CONTA</span>
           <button className="nav-item nav-item--logout" type="button" onClick={handleExit}><Icon name="close" size={19} /><span>Sair</span></button>
         </nav>
-        <div className="sidebar__quote"><span>“</span><p>Caridade que transforma vidas.</p></div>
+        <div className="sidebar__quote"><span>“</span><p>Caridade salva vidas.</p></div>
         <div className="sidebar__profile"><span className="profile-avatar">JP</span><div><strong>João Pedro</strong><small>Vicentino</small></div><span className="profile-dot" /></div>
       </aside>
       <main className="main-content">
